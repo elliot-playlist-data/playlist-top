@@ -1,0 +1,310 @@
+{
+ "playlist": "Release Radar",
+ "description": "",
+ "playlist_url": "https://open.spotify.com/playlist/37i9dQZEVXbrXWqExOoY31",
+ "captured_at": "2026-11-27T12:09:06+00:00",
+ "source": "embed",
+ "track_count": 30,
+ "tracks": [
+  {
+   "position": 1,
+   "title": "Tant de dia com de nit",
+   "artists": "Alosa",
+   "uri": "spotify:track:0wFzJzXHto6bDOdodvdawv",
+   "duration_ms": 178629,
+   "url": "https://open.spotify.com/track/0wFzJzXHto6bDOdodvdawv",
+   "album": "Tant de dia com de nit",
+   "release_date": "2026-11-26"
+  },
+  {
+   "position": 2,
+   "title": "Time Flies",
+   "artists": "Ólafur Arnalds, Nils Frahm",
+   "uri": "spotify:track:3ddQNnOgOp8A5uNwBBGKeZ",
+   "duration_ms": 228251,
+   "url": "https://open.spotify.com/track/3ddQNnOgOp8A5uNwBBGKeZ",
+   "album": "Time Flies",
+   "release_date": "2026-11-25"
+  },
+  {
+   "position": 3,
+   "title": "Préludes / Book 1, L. 117: VIII. La fille aux cheveux de lin",
+   "artists": "Claude Debussy, Víkingur Ólafsson",
+   "uri": "spotify:track:528DG2fysGfEXpXn97TSFu",
+   "duration_ms": 143805,
+   "url": "https://open.spotify.com/track/528DG2fysGfEXpXn97TSFu",
+   "album": "\"A Classical Evening\" - Music by Chopin & More",
+   "release_date": "2026-11-24"
+  },
+  {
+   "position": 4,
+   "title": "Melbourne",
+   "artists": "The Meltdown",
+   "uri": "spotify:track:2i05VeXHyoXU3Rif0HcEa3",
+   "duration_ms": 56346,
+   "url": "https://open.spotify.com/track/2i05VeXHyoXU3Rif0HcEa3",
+   "album": "Ghost Of Love",
+   "release_date": "2026-11-22"
+  },
+  {
+   "position": 5,
+   "title": "Swan Lake Suite, Op. 20a: III. Danse des cygnes. Allegro moderato",
+   "artists": "Pyotr Ilyich Tchaikovsky, Berlin Philharmonic, Mstislav Rostropovich",
+   "uri": "spotify:track:1lOa2TtRah8Uss2YlLm4vB",
+   "duration_ms": 89010,
+   "url": "https://open.spotify.com/track/1lOa2TtRah8Uss2YlLm4vB",
+   "album": "\"A Classical Evening\" - Music by Chopin & More",
+   "release_date": "2026-11-24"
+  },
+  {
+   "position": 6,
+   "title": "Vesti la giubba Variation (After Pagliacci, Act I: Vesti la giubba)",
+   "artists": "Ruggero Leoncavallo, Jan-Peter Klöpfel, Gabriele Bagnati, Lorenzo Bagnati",
+   "uri": "spotify:track:2sSawS36ITSyqmQf4RHhlF",
+   "duration_ms": 111376,
+   "url": "https://open.spotify.com/track/2sSawS36ITSyqmQf4RHhlF",
+   "album": "Vesti la giubba Variation (After Pagliacci, Act I: Vesti la giubba)",
+   "release_date": "2026-11-27"
+  },
+  {
+   "position": 7,
+   "title": "Searrach",
+   "artists": "Madra Salach",
+   "uri": "spotify:track:5hTTecgllzDt918G76baiq",
+   "duration_ms": 299785,
+   "url": "https://open.spotify.com/track/5hTTecgllzDt918G76baiq",
+   "album": "Searrach",
+   "release_date": "2026-11-20"
+  },
+  {
+   "position": 8,
+   "title": "Like Pictures #2 (Live)",
+   "artists": "Brian Eno, J.Peter Schwalm",
+   "uri": "spotify:track:0LCOM2yiHtsraicnQatkKr",
+   "duration_ms": 517826,
+   "url": "https://open.spotify.com/track/0LCOM2yiHtsraicnQatkKr",
+   "album": "Intenser",
+   "release_date": "2026-11-20"
+  },
+  {
+   "position": 9,
+   "title": "Been Listening",
+   "artists": "Johnny Flynn, Lillie Flynn",
+   "uri": "spotify:track:0hkVtoP4wbWpXAZureqU9y",
+   "duration_ms": 299640,
+   "url": "https://open.spotify.com/track/0hkVtoP4wbWpXAZureqU9y",
+   "album": "Beam Cottage",
+   "release_date": "2026-11-06"
+  },
+  {
+   "position": 10,
+   "title": "there was a door",
+   "artists": "PISS",
+   "uri": "spotify:track:5OjgYnb3KGiVKmaCNZLwzA",
+   "duration_ms": 116249,
+   "url": "https://open.spotify.com/track/5OjgYnb3KGiVKmaCNZLwzA",
+   "album": "you made me / skin on linen",
+   "release_date": "2026-10-30"
+  },
+  {
+   "position": 11,
+   "title": "Magical Thinking - Bell Choir Version",
+   "artists": "Andrew Bird",
+   "uri": "spotify:track:1sFWfr069nPs11fjtYhFwG",
+   "duration_ms": 341760,
+   "url": "https://open.spotify.com/track/1sFWfr069nPs11fjtYhFwG",
+   "album": "I Play Rocky - Music From The Original Motion Picture",
+   "release_date": "2026-11-20"
+  },
+  {
+   "position": 12,
+   "title": "Pray",
+   "artists": "Tom Waits",
+   "uri": "spotify:track:3LJseW6F0uXyXZJFTmyF5J",
+   "duration_ms": 179173,
+   "url": "https://open.spotify.com/track/3LJseW6F0uXyXZJFTmyF5J",
+   "album": "Orphans: Bonus",
+   "release_date": "2026-11-20"
+  },
+  {
+   "position": 13,
+   "title": "Dark Horse on The Wind",
+   "artists": "Radie Peat",
+   "uri": "spotify:track:67E6Ls6NiXcVbLyVYU5DMX",
+   "duration_ms": 503000,
+   "url": "https://open.spotify.com/track/67E6Ls6NiXcVbLyVYU5DMX",
+   "album": "No Human Tongue Can Tell",
+   "release_date": "2026-11-13"
+  },
+  {
+   "position": 14,
+   "title": "Crawling Ashore",
+   "artists": "Kali Malone",
+   "uri": "spotify:track:2ZoS4bCNhoFKWDaVk5Y5vC",
+   "duration_ms": 402580,
+   "url": "https://open.spotify.com/track/2ZoS4bCNhoFKWDaVk5Y5vC",
+   "album": "Burning Song",
+   "release_date": "2026-10-30"
+  },
+  {
+   "position": 15,
+   "title": "Night IV",
+   "artists": "Tom Rogerson, Four Sounds Three Distances, Liam Byrne, Clare O'Connell",
+   "uri": "spotify:track:4ab0qDgCyLhRpq3qNcnaKp",
+   "duration_ms": 261633,
+   "url": "https://open.spotify.com/track/4ab0qDgCyLhRpq3qNcnaKp",
+   "album": "Night IV",
+   "release_date": "2026-11-05"
+  },
+  {
+   "position": 16,
+   "title": "Unfolding Landscapes - Pt. 2",
+   "artists": "Erland Cooper, BBC Scottish Symphony Orchestra, Janne Nisonen",
+   "uri": "spotify:track:14xjXAumtLpIOTwBpTz2Z7",
+   "duration_ms": 368559,
+   "url": "https://open.spotify.com/track/14xjXAumtLpIOTwBpTz2Z7",
+   "album": "Dawn Chorus",
+   "release_date": "2026-11-20"
+  },
+  {
+   "position": 17,
+   "title": "Man of Steel Suite, Part 1 - Live",
+   "artists": "Hans Zimmer, The Disruptive Collective",
+   "uri": "spotify:track:2Y09qmMER9UMsBsVTkRoTU",
+   "duration_ms": 322026,
+   "url": "https://open.spotify.com/track/2Y09qmMER9UMsBsVTkRoTU",
+   "album": "Man of Steel Suite (Live)",
+   "release_date": "2026-11-20"
+  },
+  {
+   "position": 18,
+   "title": "VII. The Grace of Undómiel (The Lord of the Rings Organ Symphony)",
+   "artists": "Howard Shore, Anna Lapwood",
+   "uri": "spotify:track:6anz21BjxHSYpLdr8EqLY3",
+   "duration_ms": 162746,
+   "url": "https://open.spotify.com/track/6anz21BjxHSYpLdr8EqLY3",
+   "album": "Not All Those Who Wander Are Lost",
+   "release_date": "2026-11-13"
+  },
+  {
+   "position": 19,
+   "title": "Violin Sonata No. 2 in A Minor, BWV 1003: III. Andante",
+   "artists": "Johann Sebastian Bach, Rachel Podger",
+   "uri": "spotify:track:2IBKn115qvlazCkQjnMRSh",
+   "duration_ms": 294133,
+   "url": "https://open.spotify.com/track/2IBKn115qvlazCkQjnMRSh",
+   "album": "J. S. Bach: Complete Sonatas & Partitas for Violin Solo",
+   "release_date": "2026-11-20"
+  },
+  {
+   "position": 20,
+   "title": "Torn (feat. Dolly Parton)",
+   "artists": "U2, Dolly Parton",
+   "uri": "spotify:track:22zYIBPFc8dZj6oewNSfRF",
+   "duration_ms": 270285,
+   "url": "https://open.spotify.com/track/22zYIBPFc8dZj6oewNSfRF",
+   "album": "Carnaval De Luz (Deluxe Edition)",
+   "release_date": "2026-11-12"
+  },
+  {
+   "position": 21,
+   "title": "Prologue",
+   "artists": "Georgia Ruth",
+   "uri": "spotify:track:0ttQFvmyvjmZBViFogZNWG",
+   "duration_ms": 52986,
+   "url": "https://open.spotify.com/track/0ttQFvmyvjmZBViFogZNWG",
+   "album": "Uncanny Valley",
+   "release_date": "2026-11-13"
+  },
+  {
+   "position": 22,
+   "title": "Falling In Love",
+   "artists": "Anna Meredith",
+   "uri": "spotify:track:1PdcUiRc6DhEJQirzHmnSE",
+   "duration_ms": 140485,
+   "url": "https://open.spotify.com/track/1PdcUiRc6DhEJQirzHmnSE",
+   "album": "Wicker (Original Motion Picture Soundtrack)",
+   "release_date": "2026-10-30"
+  },
+  {
+   "position": 23,
+   "title": "Static",
+   "artists": "Felix Rösch, Echo Collective",
+   "uri": "spotify:track:4jw8sQ3Na1zWPZ8ZAYzkde",
+   "duration_ms": 120712,
+   "url": "https://open.spotify.com/track/4jw8sQ3Na1zWPZ8ZAYzkde",
+   "album": "ARP",
+   "release_date": "2026-11-13"
+  },
+  {
+   "position": 24,
+   "title": "don't step on my ladybug",
+   "artists": "yeemz, Lily Honigberg",
+   "uri": "spotify:track:7fWj4CkJtIV0zYxmb1bbF0",
+   "duration_ms": 64879,
+   "url": "https://open.spotify.com/track/7fWj4CkJtIV0zYxmb1bbF0",
+   "album": "don't step on my ladybug!",
+   "release_date": "2026-11-18"
+  },
+  {
+   "position": 25,
+   "title": "Curdled",
+   "artists": "catbandcat",
+   "uri": "spotify:track:1cULgTwayao2OEEWNPV1PT",
+   "duration_ms": 262106,
+   "url": "https://open.spotify.com/track/1cULgTwayao2OEEWNPV1PT",
+   "album": "Under My Foot",
+   "release_date": "2026-11-10"
+  },
+  {
+   "position": 26,
+   "title": "Gabrielle",
+   "artists": "The Pogues, Shane MacGowan",
+   "uri": "spotify:track:2ErM518Tu1H5cfgLKxiogk",
+   "duration_ms": 262310,
+   "url": "https://open.spotify.com/track/2ErM518Tu1H5cfgLKxiogk",
+   "album": "20th Century Paddy - The Songs of Shane MacGowan",
+   "release_date": "2026-11-13"
+  },
+  {
+   "position": 27,
+   "title": "Deadline",
+   "artists": "Steve Lacy",
+   "uri": "spotify:track:0RQGokVpYXuHlbNxYyqMLf",
+   "duration_ms": 438830,
+   "url": "https://open.spotify.com/track/0RQGokVpYXuHlbNxYyqMLf",
+   "album": "Axieme (Remastered 2026)",
+   "release_date": "2026-11-13"
+  },
+  {
+   "position": 28,
+   "title": "Stillnoise - Breathe It In Rework",
+   "artists": "Foreign Fields",
+   "uri": "spotify:track:0fGxXBZRldHlRuKajianBx",
+   "duration_ms": 322493,
+   "url": "https://open.spotify.com/track/0fGxXBZRldHlRuKajianBx",
+   "album": "Stillnoise",
+   "release_date": "2026-11-20"
+  },
+  {
+   "position": 29,
+   "title": "Out Of Control",
+   "artists": "Wilkinson, JustHooks",
+   "uri": "spotify:track:4sB48VYROXFtKbuRTreGma",
+   "duration_ms": 193103,
+   "url": "https://open.spotify.com/track/4sB48VYROXFtKbuRTreGma",
+   "album": "Out Of Control",
+   "release_date": "2026-11-11"
+  },
+  {
+   "position": 30,
+   "title": "Schelomo, B. 39: c. Andante moderato",
+   "artists": "Ernest Bloch, Sheku Kanneh-Mason, London Philharmonic Orchestra, Edward Gardner",
+   "uri": "spotify:track:3rOiLVH8c4un9k3Lym9qdf",
+   "duration_ms": 478840,
+   "url": "https://open.spotify.com/track/3rOiLVH8c4un9k3Lym9qdf",
+   "album": "Hope in Shadow",
+   "release_date": "2026-11-13"
+  }
+ ]
+}
