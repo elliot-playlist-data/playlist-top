@@ -1,0 +1,482 @@
+{
+ "playlist": "New Classical",
+ "description": "",
+ "playlist_url": "https://open.spotify.com/playlist/37i9dQZF1DWV0gynK7G6pD",
+ "captured_at": "2026-12-12T10:32:18+00:00",
+ "source": "embed",
+ "track_count": 59,
+ "tracks": [
+  {
+   "position": 1,
+   "title": "Impromptu Variation (After 6 Impromptus, Op. 5: No. 5 in B Minor)",
+   "artists": "Jean Sibelius, Jan-Peter Klöpfel, Eldbjørg Hemsing, Oslo Philharmonic Orchestra, Gergely Madaras",
+   "uri": "spotify:track:4EDwoOFsvJJReHJn1Aeu4x",
+   "duration_ms": 192453,
+   "url": "https://open.spotify.com/track/4EDwoOFsvJJReHJn1Aeu4x"
+  },
+  {
+   "position": 2,
+   "title": "Flute Sonata in E Minor, BWV 1034: III. Andante (Arr. Sowicz for Flute & Guitar)",
+   "artists": "Johann Sebastian Bach, Jeehee Han, Plínio Fernandes",
+   "uri": "spotify:track:60UdVlGMg2f20heeJHR4IG",
+   "duration_ms": 209444,
+   "url": "https://open.spotify.com/track/60UdVlGMg2f20heeJHR4IG"
+  },
+  {
+   "position": 3,
+   "title": "Ode to Joy (Arr. Peter Schindler for Piano from Symphony No. 9)",
+   "artists": "Ludwig van Beethoven, Lang Lang",
+   "uri": "spotify:track:0e2a4267bzZpIIjXYq0Vdu",
+   "duration_ms": 173053,
+   "url": "https://open.spotify.com/track/0e2a4267bzZpIIjXYq0Vdu"
+  },
+  {
+   "position": 4,
+   "title": "Violin Concerto No. 2 in D Major, K. 211: III. Rondeau. Allegro",
+   "artists": "Wolfgang Amadeus Mozart, Benjamin Baker, London Mozart Players, Jonathan Bloxham",
+   "uri": "spotify:track:5iqXkUgMOVjKmIDgoFYLom",
+   "duration_ms": 288246,
+   "url": "https://open.spotify.com/track/5iqXkUgMOVjKmIDgoFYLom"
+  },
+  {
+   "position": 5,
+   "title": "Two Waltzes: No. 2 in E Minor",
+   "artists": "Alexander Griboyedov, Alexander Malofeev",
+   "uri": "spotify:track:07JqiqbDPCjIXsg4xN6v0C",
+   "duration_ms": 144898,
+   "url": "https://open.spotify.com/track/07JqiqbDPCjIXsg4xN6v0C"
+  },
+  {
+   "position": 6,
+   "title": "Oh Let Me Not Be Proud",
+   "artists": "Max Richter",
+   "uri": "spotify:track:5KVcFe6iI7H2jJtlPNc4Tv",
+   "duration_ms": 166671,
+   "url": "https://open.spotify.com/track/5KVcFe6iI7H2jJtlPNc4Tv"
+  },
+  {
+   "position": 7,
+   "title": "Piano Concerto No. 2 in G Minor, Op. 16: II. Scherzo. Vivace - Live",
+   "artists": "Sergei Prokofiev, Yuja Wang, Berlin Philharmonic, Paavo Järvi",
+   "uri": "spotify:track:75Zbe0qHqbCBv2FX43Xzcm",
+   "duration_ms": 140834,
+   "url": "https://open.spotify.com/track/75Zbe0qHqbCBv2FX43Xzcm"
+  },
+  {
+   "position": 8,
+   "title": "Alla Turca Jazz, Op. 5a",
+   "artists": "Fazıl Say",
+   "uri": "spotify:track:59Eqmk89oiQElWWSZ5nSII",
+   "duration_ms": 105733,
+   "url": "https://open.spotify.com/track/59Eqmk89oiQElWWSZ5nSII"
+  },
+  {
+   "position": 9,
+   "title": "Raising the Sail (Arr. for Harp by Reyer Zwart)",
+   "artists": "Philip Glass, Lavinia Meijer",
+   "uri": "spotify:track:28B9Xh2dhVdLwyskCVeKRh",
+   "duration_ms": 173548,
+   "url": "https://open.spotify.com/track/28B9Xh2dhVdLwyskCVeKRh"
+  },
+  {
+   "position": 10,
+   "title": "33 Miniatures: No. 31, Main Theme from Sunny Night",
+   "artists": "Giya Kancheli, Olga Jegunova-Oppetit",
+   "uri": "spotify:track:4Q3ZjHS3BUpfUIWVt8yOlz",
+   "duration_ms": 110800,
+   "url": "https://open.spotify.com/track/4Q3ZjHS3BUpfUIWVt8yOlz"
+  },
+  {
+   "position": 11,
+   "title": "Symphony of Psalms, K052: I. Exaudi orationem meam",
+   "artists": "Igor Stravinsky, Bavarian Radio Symphony Orchestra, Sir Simon Rattle, Bavarian Radio Chorus",
+   "uri": "spotify:track:5MlN5XccOfZySnbKXhhF1V",
+   "duration_ms": 186464,
+   "url": "https://open.spotify.com/track/5MlN5XccOfZySnbKXhhF1V"
+  },
+  {
+   "position": 12,
+   "title": "Poème pour piano et quatuor à cordes: II. Clair et calme",
+   "artists": "Gabriel Dupont, Quintette Syntonia",
+   "uri": "spotify:track:24j05AY5XsCQhr9PgqpGCr",
+   "duration_ms": 326320,
+   "url": "https://open.spotify.com/track/24j05AY5XsCQhr9PgqpGCr"
+  },
+  {
+   "position": 13,
+   "title": "Concerto Grosso in G Minor, Op. 6 No. 8 \"Christmas Concerto\": VI. Pastorale ad libitum: Largo (Arr. for Piano by Peter Breiner)",
+   "artists": "Arcangelo Corelli, Peter Breiner",
+   "uri": "spotify:track:6s3gaPZgnfVR90KCRVUXey",
+   "duration_ms": 220960,
+   "url": "https://open.spotify.com/track/6s3gaPZgnfVR90KCRVUXey"
+  },
+  {
+   "position": 14,
+   "title": "Where Do We Go? - Piano & Strings",
+   "artists": "Keane Wang",
+   "uri": "spotify:track:5Vn6fcPZaEQ60t65YT2qoG",
+   "duration_ms": 213260,
+   "url": "https://open.spotify.com/track/5Vn6fcPZaEQ60t65YT2qoG"
+  },
+  {
+   "position": 15,
+   "title": "String Quartet No. 3 \"Mishima\" (Arr. for Organ by James McVinnie): III. Blood Oath",
+   "artists": "Philip Glass, James McVinnie",
+   "uri": "spotify:track:27LMshjAGuNw0VLQukMDub",
+   "duration_ms": 232480,
+   "url": "https://open.spotify.com/track/27LMshjAGuNw0VLQukMDub"
+  },
+  {
+   "position": 16,
+   "title": "Little Things - Christmas Version",
+   "artists": "Adrián Berenguer",
+   "uri": "spotify:track:3QF0ZSv0xz3V5eiPbz3Czq",
+   "duration_ms": 191606,
+   "url": "https://open.spotify.com/track/3QF0ZSv0xz3V5eiPbz3Czq"
+  },
+  {
+   "position": 17,
+   "title": "L'île (de-constructed)",
+   "artists": "Alban Claudin",
+   "uri": "spotify:track:4Va8cXIsG5pOagnfDswfuJ",
+   "duration_ms": 147200,
+   "url": "https://open.spotify.com/track/4Va8cXIsG5pOagnfDswfuJ"
+  },
+  {
+   "position": 18,
+   "title": "Tom Bowling and Other Song Arrangements: No. 6, I Wonder as I Wander (Perf. on Oboe & English Horn)",
+   "artists": "Benjamin Britten, Traditional, Nicholas Daniel",
+   "uri": "spotify:track:3ki7xhNlsbj00h1meiP3rs",
+   "duration_ms": 242600,
+   "url": "https://open.spotify.com/track/3ki7xhNlsbj00h1meiP3rs"
+  },
+  {
+   "position": 19,
+   "title": "Du bist die Ruh, D. 776 - Arr. for Cello by Natasha Otero",
+   "artists": "Franz Schubert, Natasha Otero, Therése Therén",
+   "uri": "spotify:track:46xt6ojXSgjhWEkYsYrHBg",
+   "duration_ms": 315830,
+   "url": "https://open.spotify.com/track/46xt6ojXSgjhWEkYsYrHBg"
+  },
+  {
+   "position": 20,
+   "title": "Blumenleben, Op. 19: VI. Rote Nelken (Red Carnations)",
+   "artists": "Dora Pejačević, Roberta Pandolfi",
+   "uri": "spotify:track:5H9H2G8wSe2L96MmwfYKT0",
+   "duration_ms": 178816,
+   "url": "https://open.spotify.com/track/5H9H2G8wSe2L96MmwfYKT0"
+  },
+  {
+   "position": 21,
+   "title": "White Christmas",
+   "artists": "Irving Berlin, Patrick Hamilton",
+   "uri": "spotify:track:1Zc2eDQDaN9WLvykwG4YEA",
+   "duration_ms": 172613,
+   "url": "https://open.spotify.com/track/1Zc2eDQDaN9WLvykwG4YEA"
+  },
+  {
+   "position": 22,
+   "title": "Judas Maccabaeus, HWV 63, Act III: Soli & Chorus. Sing unto God (Israelites)",
+   "artists": "George Frideric Handel, Justin Doyle, Helen Charlston, Benjamin Hulett, RIAS Kammerchor, Akademie für Alte Musik Berlin",
+   "uri": "spotify:track:6buP1wlfRwTKGlGO9rCrXK",
+   "duration_ms": 167493,
+   "url": "https://open.spotify.com/track/6buP1wlfRwTKGlGO9rCrXK"
+  },
+  {
+   "position": 23,
+   "title": "Symphony in E-flat major AJR I:19 - III. Menuetto",
+   "artists": "Anton Reicha, Munich Radio Orchestra, Valentin Egel",
+   "uri": "spotify:track:0pNp8PTATSH5yTdfWmD1Uz",
+   "duration_ms": 182060,
+   "url": "https://open.spotify.com/track/0pNp8PTATSH5yTdfWmD1Uz"
+  },
+  {
+   "position": 24,
+   "title": "Rebikov Berceuse Variation (After 3 Morceaux, Op. 7: I. Berceuse)",
+   "artists": "Vladimir Rebikov, Pascal Hahn, Gabriele Bagnati",
+   "uri": "spotify:track:2EIIHtR7CM1x8A5ABiK9u4",
+   "duration_ms": 107622,
+   "url": "https://open.spotify.com/track/2EIIHtR7CM1x8A5ABiK9u4"
+  },
+  {
+   "position": 25,
+   "title": "Three Preludes for Violoncello and Piano: Prelude No. 1",
+   "artists": "Nikol Bóková, Tomas Jamnik",
+   "uri": "spotify:track:60Mvkp0Ip1uqP0j0IlDVeC",
+   "duration_ms": 204087,
+   "url": "https://open.spotify.com/track/60Mvkp0Ip1uqP0j0IlDVeC"
+  },
+  {
+   "position": 26,
+   "title": "The First Nowell",
+   "artists": "Traditionnel, Dulci Jubilo, Christopher Gibert",
+   "uri": "spotify:track:1KKp0O3BnnqscUheIRfIoG",
+   "duration_ms": 245600,
+   "url": "https://open.spotify.com/track/1KKp0O3BnnqscUheIRfIoG"
+  },
+  {
+   "position": 27,
+   "title": "El Mesías, HWV 56: Pt. III, No. 40. Aria: Yo sé que mi Redentor vive",
+   "artists": "George Frideric Handel, Bach Collegium San Diego, Estelí Gomez, Martin Davids, Ruben Valenzuela",
+   "uri": "spotify:track:2va2InrjM8bJx4FKLN6W6H",
+   "duration_ms": 384346,
+   "url": "https://open.spotify.com/track/2va2InrjM8bJx4FKLN6W6H"
+  },
+  {
+   "position": 28,
+   "title": "Epigram No. 10",
+   "artists": "João Marcondes, Ad Libitum",
+   "uri": "spotify:track:11Qiy9sLZSdrFFGu3QspgT",
+   "duration_ms": 155258,
+   "url": "https://open.spotify.com/track/11Qiy9sLZSdrFFGu3QspgT"
+  },
+  {
+   "position": 29,
+   "title": "Deux Légendes, S. 175: No. 2, St. François de Paule marchant sur les flots",
+   "artists": "Franz Liszt, Alexandra Kaptein",
+   "uri": "spotify:track:4N7871YJtfud7h3ySa99Wo",
+   "duration_ms": 493505,
+   "url": "https://open.spotify.com/track/4N7871YJtfud7h3ySa99Wo"
+  },
+  {
+   "position": 30,
+   "title": "6 Sonatas for Recorder and Basso Continuo, Op. 1 Sonata No. 3 in E minor III. Grave",
+   "artists": "Johann Ernst Galliard, Heidi Fardell, Poppy Walshaw, Lynda Sayce, Robin Bigwood",
+   "uri": "spotify:track:7kU7jG2WqOLafhqZQtPSRB",
+   "duration_ms": 102173,
+   "url": "https://open.spotify.com/track/7kU7jG2WqOLafhqZQtPSRB"
+  },
+  {
+   "position": 31,
+   "title": "Suite No. 6 in G Major, Op. 1: II. Gigue",
+   "artists": "Pierre Danican Philidor, Musica Gloria, Nele Vertommen, Beniamino Paganini",
+   "uri": "spotify:track:0Bpeuyr7juOtz86R1FIOx3",
+   "duration_ms": 96000,
+   "url": "https://open.spotify.com/track/0Bpeuyr7juOtz86R1FIOx3"
+  },
+  {
+   "position": 32,
+   "title": "Alexander Balus, HWV 65: Recit. and Aria. Convey Me to Some Peaceful Shore (Cleopatra)",
+   "artists": "George Frideric Handel, Catherine Trottmann, Orchestre de l'Opéra Royal, Stefan Plewniak",
+   "uri": "spotify:track:0BHgNDMkJTXrxKVxgS3xV4",
+   "duration_ms": 214960,
+   "url": "https://open.spotify.com/track/0BHgNDMkJTXrxKVxgS3xV4"
+  },
+  {
+   "position": 33,
+   "title": "Recomposed. Vivaldi, The Four Seasons: XI. Winter 2",
+   "artists": "Max Richter, Sayaka Shoji, Franz Schubert Filharmonia",
+   "uri": "spotify:track:6zJQh26WD50MMVQYvQw337",
+   "duration_ms": 179309,
+   "url": "https://open.spotify.com/track/6zJQh26WD50MMVQYvQw337"
+  },
+  {
+   "position": 34,
+   "title": "Estudio en Mi Menor",
+   "artists": "Francisco Tárrega, Aire Andaluz",
+   "uri": "spotify:track:4IoAcvn4aTJXrsNmRRVj0r",
+   "duration_ms": 98820,
+   "url": "https://open.spotify.com/track/4IoAcvn4aTJXrsNmRRVj0r"
+  },
+  {
+   "position": 35,
+   "title": "11. Simple Song in E-flat Major (Abridged)",
+   "artists": "Mitchell Yoshida",
+   "uri": "spotify:track:1OGoQgDd7Vhf1hPwHHdhec",
+   "duration_ms": 170703,
+   "url": "https://open.spotify.com/track/1OGoQgDd7Vhf1hPwHHdhec"
+  },
+  {
+   "position": 36,
+   "title": "Thread",
+   "artists": "Shaya Lambert, Sonoras",
+   "uri": "spotify:track:1D4kkpr3oFRnLjnVjBOUsF",
+   "duration_ms": 124382,
+   "url": "https://open.spotify.com/track/1D4kkpr3oFRnLjnVjBOUsF"
+  },
+  {
+   "position": 37,
+   "title": "I Believe This Is Jesus (Arr. for vocal ensemble by Undine Smith Moore) - Live",
+   "artists": "Traditional, VocalEssence Ensemble Singers, Philip Brunelle",
+   "uri": "spotify:track:7pQeP0MI8EPqHJY1X9nk2U",
+   "duration_ms": 102280,
+   "url": "https://open.spotify.com/track/7pQeP0MI8EPqHJY1X9nk2U"
+  },
+  {
+   "position": 38,
+   "title": "Le jeu sentimental: No. 7, Finale",
+   "artists": "Jean Françaix, Ransom Wilson, Orchestre Pasdeloup",
+   "uri": "spotify:track:24V6igWDICeGZuTnyD2Be3",
+   "duration_ms": 389066,
+   "url": "https://open.spotify.com/track/24V6igWDICeGZuTnyD2Be3"
+  },
+  {
+   "position": 39,
+   "title": "God Rest Ye, Merry Gentlemen (arr. for recorder quartet by Fredrik Österling)",
+   "artists": "Woodpeckers Recorder Quartet, Jadran Duncumb",
+   "uri": "spotify:track:5DBK0nUlQ8rkrcwoay7DlD",
+   "duration_ms": 94613,
+   "url": "https://open.spotify.com/track/5DBK0nUlQ8rkrcwoay7DlD"
+  },
+  {
+   "position": 40,
+   "title": "Im Abendrot, D. 799 (Transcr. for Cello and Piano by Christoph Heesch)",
+   "artists": "Franz Schubert, Christoph Heesch, Nuron Mukumi",
+   "uri": "spotify:track:50n19LoHMiHAdZz1lCBA3a",
+   "duration_ms": 209146,
+   "url": "https://open.spotify.com/track/50n19LoHMiHAdZz1lCBA3a"
+  },
+  {
+   "position": 41,
+   "title": "Tableaux d'une exposition: V. Ballet des poussins dans leurs coques (Arr. for Piano Trio by Boris de Larochelambert)",
+   "artists": "Modest Mussorgsky, Trio Chausson",
+   "uri": "spotify:track:5XdbwFOP2WgP3XGApIIRMZ",
+   "duration_ms": 80086,
+   "url": "https://open.spotify.com/track/5XdbwFOP2WgP3XGApIIRMZ"
+  },
+  {
+   "position": 42,
+   "title": "Prelude in C minor BWV 847",
+   "artists": "OLEH IVONCHYK",
+   "uri": "spotify:track:5SPYqDvXtpFV15zva0j6M1",
+   "duration_ms": 91231,
+   "url": "https://open.spotify.com/track/5SPYqDvXtpFV15zva0j6M1"
+  },
+  {
+   "position": 43,
+   "title": "9. Szene - König Darnley, Earl von Brothwell, Duncan",
+   "artists": "Erich Riede, Capitol Symphonie Orchester, Yuval Zorn, Simon Bailey, Gleb Ivanov, Piotr Niewiadomski, Johannes Schwarz",
+   "uri": "spotify:track:0QxTFmCrC4uqtqQJKsExHf",
+   "duration_ms": 458933,
+   "url": "https://open.spotify.com/track/0QxTFmCrC4uqtqQJKsExHf"
+  },
+  {
+   "position": 44,
+   "title": "Knee Play 5",
+   "artists": "Philip Glass, Marc Djokic",
+   "uri": "spotify:track:516ucBw5bLktorOVe6SpJc",
+   "duration_ms": 273664,
+   "url": "https://open.spotify.com/track/516ucBw5bLktorOVe6SpJc"
+  },
+  {
+   "position": 45,
+   "title": "Morceau de Concours",
+   "artists": "Marie-Emmanuel-Augustin Savard, Francesco Corsini, Matteo Pettenà, Liceo Musicale Percoto",
+   "uri": "spotify:track:1iYmSqNLL3aDHt5QuLufxe",
+   "duration_ms": 448266,
+   "url": "https://open.spotify.com/track/1iYmSqNLL3aDHt5QuLufxe"
+  },
+  {
+   "position": 46,
+   "title": "Les Feuilles d'Automne",
+   "artists": "Antoine Boyer, Benjamin Valette",
+   "uri": "spotify:track:2wgBvsCOA5U1Is7pve2YSw",
+   "duration_ms": 225080,
+   "url": "https://open.spotify.com/track/2wgBvsCOA5U1Is7pve2YSw"
+  },
+  {
+   "position": 47,
+   "title": "Epitaph for a Poet",
+   "artists": "Cecil Cohen, Emery Stephens, Bryon Wilson",
+   "uri": "spotify:track:2deWEmS9sF8spvWmN59CJk",
+   "duration_ms": 118698,
+   "url": "https://open.spotify.com/track/2deWEmS9sF8spvWmN59CJk"
+  },
+  {
+   "position": 48,
+   "title": "Nadalenques Valencianes",
+   "artists": "Eduardo Betes, Ximo Tarín Micó, Barcelona Wind Symphony",
+   "uri": "spotify:track:7v8qHAt4MMT07WOYTj4jM3",
+   "duration_ms": 700600,
+   "url": "https://open.spotify.com/track/7v8qHAt4MMT07WOYTj4jM3"
+  },
+  {
+   "position": 49,
+   "title": "The Second Book of Songes: No. 2, Flow, My Tears",
+   "artists": "John Dowland, Capella De La Torre, Katharina Bauml, Margaret Hunter",
+   "uri": "spotify:track:485GlenHEIiuzeVtrgmBVp",
+   "duration_ms": 225216,
+   "url": "https://open.spotify.com/track/485GlenHEIiuzeVtrgmBVp"
+  },
+  {
+   "position": 50,
+   "title": "Ciacona in F Minor, P. 43",
+   "artists": "Johann Pachelbel, Daniel Trumbull",
+   "uri": "spotify:track:5WEwDgvGBraDwGet1CVu3w",
+   "duration_ms": 386863,
+   "url": "https://open.spotify.com/track/5WEwDgvGBraDwGet1CVu3w"
+  },
+  {
+   "position": 51,
+   "title": "Dum silentium teneret omnia",
+   "artists": "Guillaume Bouzignac, Pietro Consoloni, Lunaensemble",
+   "uri": "spotify:track:06AixcNhsWByVqX6RwzTIi",
+   "duration_ms": 303749,
+   "url": "https://open.spotify.com/track/06AixcNhsWByVqX6RwzTIi"
+  },
+  {
+   "position": 52,
+   "title": "Jobiniana No. 6 for String Quintet",
+   "artists": "João Marcondes",
+   "uri": "spotify:track:2bbsNHVI6OuxQiIAWpIQbg",
+   "duration_ms": 105734,
+   "url": "https://open.spotify.com/track/2bbsNHVI6OuxQiIAWpIQbg"
+  },
+  {
+   "position": 53,
+   "title": "Hoi Nazan im (Arr. for Piano by Robert Andriasyan)",
+   "artists": "Komitas, Ruben Kozin",
+   "uri": "spotify:track:7GtbyVKDkdLVH7lyRDcRvF",
+   "duration_ms": 86973,
+   "url": "https://open.spotify.com/track/7GtbyVKDkdLVH7lyRDcRvF"
+  },
+  {
+   "position": 54,
+   "title": "Prelude and Fugue in E Minor, BWV 548: I. Prelude",
+   "artists": "Johann Sebastian Bach, Johannes Matthias Michel",
+   "uri": "spotify:track:7HpAWGJHGBNEB5cEcCEZVP",
+   "duration_ms": 361500,
+   "url": "https://open.spotify.com/track/7HpAWGJHGBNEB5cEcCEZVP"
+  },
+  {
+   "position": 55,
+   "title": "Eleven Chorale Preludes, Op. 122: No. 10, Herzlich tut mich verlangen (Transc. for Cello and Piano by Gwendal Giguelay and Louis Rodde)",
+   "artists": "Johannes Brahms, Louis Rodde, Gwendal Giguelay",
+   "uri": "spotify:track:5ywz04ExTzusI6uX3UnwI2",
+   "duration_ms": 152493,
+   "url": "https://open.spotify.com/track/5ywz04ExTzusI6uX3UnwI2"
+  },
+  {
+   "position": 56,
+   "title": "Fragrance I Loved: I. Scent of Sakura",
+   "artists": "Nobuhito Sato, Nathan Mertens, Christina Jennings, Margaret McDonald",
+   "uri": "spotify:track:3rrGWY1ZtGhQ0vwytitTf5",
+   "duration_ms": 245891,
+   "url": "https://open.spotify.com/track/3rrGWY1ZtGhQ0vwytitTf5"
+  },
+  {
+   "position": 57,
+   "title": "String Quartet No. 1 “Hypnagogia”, Op. 7: Cycle III",
+   "artists": "Julián De La Chica, Kahlo Quartet",
+   "uri": "spotify:track:5pYLvJiOXZm6rDH4iMmPmu",
+   "duration_ms": 141735,
+   "url": "https://open.spotify.com/track/5pYLvJiOXZm6rDH4iMmPmu"
+  },
+  {
+   "position": 58,
+   "title": "In Nomine Domini (Gloria tibi Trinitas)",
+   "artists": "Thomas Tomkins, Jan Willem Jansen",
+   "uri": "spotify:track:2Xh7bZAYfLdfd4V963ZjY2",
+   "duration_ms": 273080,
+   "url": "https://open.spotify.com/track/2Xh7bZAYfLdfd4V963ZjY2"
+  },
+  {
+   "position": 59,
+   "title": "Magnificat Primi Toni VI",
+   "artists": "Johann Pachelbel, Leonardo Antonio Di Chiara Leonardo Di Chiara, Leonardo Antonio Di Chiara",
+   "uri": "spotify:track:0ITIOOvxfhnMjiMyPzxOLx",
+   "duration_ms": 102123,
+   "url": "https://open.spotify.com/track/0ITIOOvxfhnMjiMyPzxOLx"
+  }
+ ]
+}
