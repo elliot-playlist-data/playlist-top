@@ -788,24 +788,24 @@
   "top": [
    {
     "position": 1,
-    "title": "Simple Homecoming Loop",
-    "artists": "Clark",
-    "uri": "spotify:track:5H5MYYPbLmu9AUdbDIlAJP",
-    "url": "https://open.spotify.com/track/5H5MYYPbLmu9AUdbDIlAJP"
-   },
-   {
-    "position": 2,
-    "title": "Hamnavoe",
-    "artists": "Erland Cooper",
-    "uri": "spotify:track:1jTmW7XiU76uCEBohhO4Mb",
-    "url": "https://open.spotify.com/track/1jTmW7XiU76uCEBohhO4Mb"
-   },
-   {
-    "position": 3,
     "title": "Overgrown",
     "artists": "Cinder Well",
     "uri": "spotify:track:5zL6UZHccxrvRxNUPJerAt",
     "url": "https://open.spotify.com/track/5zL6UZHccxrvRxNUPJerAt"
+   },
+   {
+    "position": 2,
+    "title": "Sisyphe",
+    "artists": "Colin Vallon, Patrice Moret, Julian Sartorius",
+    "uri": "spotify:track:6piXN2gputJdiVAXp2f2UP",
+    "url": "https://open.spotify.com/track/6piXN2gputJdiVAXp2f2UP"
+   },
+   {
+    "position": 3,
+    "title": "GOL",
+    "artists": "Martin Kohlstedt",
+    "uri": "spotify:track:0NW2fPKjndw1JVkdGQizWh",
+    "url": "https://open.spotify.com/track/0NW2fPKjndw1JVkdGQizWh"
    }
   ]
  },
@@ -1125,24 +1125,24 @@
   "top": [
    {
     "position": 1,
-    "title": "Housofpsychoticwomn",
-    "artists": "Ethel Cain",
-    "uri": "spotify:track:71fTPFFg5zK9OR3tMyZY2x",
-    "url": "https://open.spotify.com/track/71fTPFFg5zK9OR3tMyZY2x"
+    "title": "Blockage",
+    "artists": "Pigs Pigs Pigs Pigs Pigs Pigs Pigs",
+    "uri": "spotify:track:4xJfsFXJITax9I1GrGPVEI",
+    "url": "https://open.spotify.com/track/4xJfsFXJITax9I1GrGPVEI"
    },
    {
     "position": 2,
-    "title": "Vacillator",
-    "artists": "Ethel Cain",
-    "uri": "spotify:track:2qaEUTFIjxaQJB8zHRJVWH",
-    "url": "https://open.spotify.com/track/2qaEUTFIjxaQJB8zHRJVWH"
+    "title": "Detroit",
+    "artists": "Pigs Pigs Pigs Pigs Pigs Pigs Pigs",
+    "uri": "spotify:track:0Flc3SFbznKYqC3qhXYNqL",
+    "url": "https://open.spotify.com/track/0Flc3SFbznKYqC3qhXYNqL"
    },
    {
     "position": 3,
-    "title": "Onanist",
-    "artists": "Ethel Cain",
-    "uri": "spotify:track:3beHIDAfBhZIV0tjq5h2nU",
-    "url": "https://open.spotify.com/track/3beHIDAfBhZIV0tjq5h2nU"
+    "title": "Collider",
+    "artists": "Pigs Pigs Pigs Pigs Pigs Pigs Pigs",
+    "uri": "spotify:track:0vJjiUdZ07h1QtFn6eyxA2",
+    "url": "https://open.spotify.com/track/0vJjiUdZ07h1QtFn6eyxA2"
    }
   ]
  },
@@ -1359,24 +1359,24 @@
   "top": [
    {
     "position": 1,
-    "title": "Two Of A Kind",
-    "artists": "Romance",
-    "uri": "spotify:track:5fEX3UUDtzUUhvpmehngdV",
-    "url": "https://open.spotify.com/track/5fEX3UUDtzUUhvpmehngdV"
-   },
-   {
-    "position": 2,
-    "title": "Emociones",
-    "artists": "Josephine Moriko, innerinnerlife",
-    "uri": "spotify:track:4ePfwNywSDRLGZx4oZEW7Y",
-    "url": "https://open.spotify.com/track/4ePfwNywSDRLGZx4oZEW7Y"
-   },
-   {
-    "position": 3,
     "title": "Shrine",
     "artists": "April Magazine",
     "uri": "spotify:track:4fHN8zEVY4HKCrIn1vwpdM",
     "url": "https://open.spotify.com/track/4fHN8zEVY4HKCrIn1vwpdM"
+   },
+   {
+    "position": 2,
+    "title": "Here Song - Demo",
+    "artists": "Heart",
+    "uri": "spotify:track:17JF1K1bRZtvRdlo289mpb",
+    "url": "https://open.spotify.com/track/17JF1K1bRZtvRdlo289mpb"
+   },
+   {
+    "position": 3,
+    "title": "Love Stepping Out",
+    "artists": "Disco Inferno",
+    "uri": "spotify:track:0y2JcEtNuMHwPkBx7bVWRE",
+    "url": "https://open.spotify.com/track/0y2JcEtNuMHwPkBx7bVWRE"
    }
   ]
  },
