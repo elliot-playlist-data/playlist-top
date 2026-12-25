@@ -2,22 +2,32 @@
  "playlist": "Release Radar",
  "description": "",
  "playlist_url": "https://open.spotify.com/playlist/37i9dQZEVXbrXWqExOoY31",
- "captured_at": "2026-12-18T09:28:53+00:00",
+ "captured_at": "2026-12-25T10:22:48+00:00",
  "source": "embed",
  "track_count": 30,
  "tracks": [
   {
    "position": 1,
-   "title": "the governor’s waltz",
-   "artists": "Phoebe Bridgers",
-   "uri": "spotify:track:2eWD0PuREc4jtTEiIiAv8K",
-   "duration_ms": 192492,
-   "url": "https://open.spotify.com/track/2eWD0PuREc4jtTEiIiAv8K",
-   "album": "lost demos",
-   "release_date": "2026-12-16"
+   "title": "Amarillo Slim",
+   "artists": "Charley Crockett",
+   "uri": "spotify:track:6diryvMcIclTm2HopFg0QU",
+   "duration_ms": 239972,
+   "url": "https://open.spotify.com/track/6diryvMcIclTm2HopFg0QU",
+   "album": "Amarillo Slim",
+   "release_date": "2026-12-25"
   },
   {
    "position": 2,
+   "title": "Shostakovich: Concerto for Piano, Trumpet and String Orchestra No. 1 in C Minor, Op. 35: I. Allegretto",
+   "artists": "Dmitri Shostakovich, Maurice André, Jean-François Paillard, Jean-Francois Paillard Chamber Orchestra",
+   "uri": "spotify:track:49m3pNVImHzSLAb8UHGX0f",
+   "duration_ms": 356933,
+   "url": "https://open.spotify.com/track/49m3pNVImHzSLAb8UHGX0f",
+   "album": "Focus on the Trumpet - An Essential Classical Stopover",
+   "release_date": "2026-12-25"
+  },
+  {
+   "position": 3,
    "title": "Lone Whitethorn (feat. Anna B Savage) - Steven Wilson Remix",
    "artists": "Orbital, Anna B Savage, Steven Wilson",
    "uri": "spotify:track:5NmtLgz61OamEegW2sOr9r",
@@ -27,37 +37,7 @@
    "release_date": "2026-12-18"
   },
   {
-   "position": 3,
-   "title": "Searrach",
-   "artists": "Madra Salach",
-   "uri": "spotify:track:5hTTecgllzDt918G76baiq",
-   "duration_ms": 299785,
-   "url": "https://open.spotify.com/track/5hTTecgllzDt918G76baiq",
-   "album": "Searrach",
-   "release_date": "2026-11-20"
-  },
-  {
    "position": 4,
-   "title": "Africa Suite, Part 1: Tears of the Sun - Kopano, Part III - Live",
-   "artists": "Hans Zimmer, The Disruptive Collective",
-   "uri": "spotify:track:7vCfNBx8IYzvE7XHf093HI",
-   "duration_ms": 303984,
-   "url": "https://open.spotify.com/track/7vCfNBx8IYzvE7XHf093HI",
-   "album": "Africa Suite (Live)",
-   "release_date": "2026-12-11"
-  },
-  {
-   "position": 5,
-   "title": "Unfolding Landscapes - Pt. 2",
-   "artists": "Erland Cooper, BBC Scottish Symphony Orchestra, Janne Nisonen",
-   "uri": "spotify:track:14xjXAumtLpIOTwBpTz2Z7",
-   "duration_ms": 368559,
-   "url": "https://open.spotify.com/track/14xjXAumtLpIOTwBpTz2Z7",
-   "album": "Dawn Chorus",
-   "release_date": "2026-11-20"
-  },
-  {
-   "position": 6,
    "title": "Every Building Casts a Shadow - Extended Mix",
    "artists": "TVAM, Sharon Van Etten",
    "uri": "spotify:track:0Dp1f9gvDKYGQ3FyTXxput",
@@ -65,6 +45,26 @@
    "url": "https://open.spotify.com/track/0Dp1f9gvDKYGQ3FyTXxput",
    "album": "Every Building Casts a Shadow",
    "release_date": "2026-11-27"
+  },
+  {
+   "position": 5,
+   "title": "Sepia",
+   "artists": "Mahir",
+   "uri": "spotify:track:5cU8gqcW1uxkMj1P4yYVlY",
+   "duration_ms": 136515,
+   "url": "https://open.spotify.com/track/5cU8gqcW1uxkMj1P4yYVlY",
+   "album": "Sepia",
+   "release_date": "2026-12-05"
+  },
+  {
+   "position": 6,
+   "title": "Africa Suite, Part 1: Tears of the Sun - Kopano, Part III - Live",
+   "artists": "Hans Zimmer, The Disruptive Collective",
+   "uri": "spotify:track:7vCfNBx8IYzvE7XHf093HI",
+   "duration_ms": 303984,
+   "url": "https://open.spotify.com/track/7vCfNBx8IYzvE7XHf093HI",
+   "album": "Africa Suite (Live)",
+   "release_date": "2026-12-11"
   },
   {
    "position": 7,
@@ -78,46 +78,6 @@
   },
   {
    "position": 8,
-   "title": "Requiem for a Queen",
-   "artists": "Kat Frankie, B O D I E S",
-   "uri": "spotify:track:6HxfrgUIhaEgLxzvMvJ32k",
-   "duration_ms": 279634,
-   "url": "https://open.spotify.com/track/6HxfrgUIhaEgLxzvMvJ32k",
-   "album": "The Dream",
-   "release_date": "2026-11-20"
-  },
-  {
-   "position": 9,
-   "title": "River",
-   "artists": "Blondine Morisson",
-   "uri": "spotify:track:3qqqLrbvpFOVaRzk47m2A1",
-   "duration_ms": 252628,
-   "url": "https://open.spotify.com/track/3qqqLrbvpFOVaRzk47m2A1",
-   "album": "Move Me Once More",
-   "release_date": "2026-11-20"
-  },
-  {
-   "position": 10,
-   "title": "Journey to the End of the Night",
-   "artists": "Lisa Morgenstern, Munich Radio Orchestra, Bulgarian Voices Berlin",
-   "uri": "spotify:track:0pjWfysiDiMb0oLPoC5XtA",
-   "duration_ms": 304145,
-   "url": "https://open.spotify.com/track/0pjWfysiDiMb0oLPoC5XtA",
-   "album": "Journey to the End of the Night",
-   "release_date": "2026-11-20"
-  },
-  {
-   "position": 11,
-   "title": "Mink",
-   "artists": "Anna Meredith",
-   "uri": "spotify:track:7hhW3u6s5qalHx5LvkJbwg",
-   "duration_ms": 281664,
-   "url": "https://open.spotify.com/track/7hhW3u6s5qalHx5LvkJbwg",
-   "album": "Mink",
-   "release_date": "2026-11-25"
-  },
-  {
-   "position": 12,
    "title": "Under a Silent Dream",
    "artists": "Can Olgun, Becca Stevens, Carl Morgan, Desmond White, Jochen Rueckert",
    "uri": "spotify:track:6winTOgqbiLR0nKV0tP5dD",
@@ -127,27 +87,7 @@
    "release_date": "2026-11-30"
   },
   {
-   "position": 13,
-   "title": "Rewind (Trees)",
-   "artists": "Frederik Daelemans",
-   "uri": "spotify:track:0MGSLNUpanEZa2Z2YNCJUz",
-   "duration_ms": 229627,
-   "url": "https://open.spotify.com/track/0MGSLNUpanEZa2Z2YNCJUz",
-   "album": "Replica",
-   "release_date": "2026-11-20"
-  },
-  {
-   "position": 14,
-   "title": "Chamomile",
-   "artists": "Tim Reynolds",
-   "uri": "spotify:track:0qe8jjZfzfFO6KCCVyZ1Fl",
-   "duration_ms": 214347,
-   "url": "https://open.spotify.com/track/0qe8jjZfzfFO6KCCVyZ1Fl",
-   "album": "Chamomile",
-   "release_date": "2026-11-20"
-  },
-  {
-   "position": 15,
+   "position": 9,
    "title": "I Tried (After Cello Suite No. 2 in D Minor, BWV 1008: I. Prélude)",
    "artists": "Anastasia Kobekina, Ringdown",
    "uri": "spotify:track:6OccbB8hMKWSnEDHpnOz3K",
@@ -157,97 +97,67 @@
    "release_date": "2026-12-04"
   },
   {
-   "position": 16,
-   "title": "Violin Sonata No. 1 in G Minor, BWV 1001: I. Adagio",
-   "artists": "Johann Sebastian Bach, Rachel Podger",
-   "uri": "spotify:track:2MRoICA1NhjFI4WrYsUDQN",
-   "duration_ms": 222760,
-   "url": "https://open.spotify.com/track/2MRoICA1NhjFI4WrYsUDQN",
-   "album": "J. S. Bach: Complete Sonatas & Partitas for Violin Solo",
-   "release_date": "2026-11-20"
+   "position": 10,
+   "title": "Emerentias himlafärd",
+   "artists": "Drömklang, Sagor & Swing",
+   "uri": "spotify:track:4nV22aCC9eYU28I9Wm2LTY",
+   "duration_ms": 184577,
+   "url": "https://open.spotify.com/track/4nV22aCC9eYU28I9Wm2LTY",
+   "album": "Emerentias himlafärd",
+   "release_date": "2026-12-08"
   },
   {
-   "position": 17,
-   "title": "Pour toi",
-   "artists": "Petite-Vallée",
-   "uri": "spotify:track:1eQ3NmtY1OWin4y9HSNlKD",
-   "duration_ms": 237674,
-   "url": "https://open.spotify.com/track/1eQ3NmtY1OWin4y9HSNlKD",
-   "album": "Petite-Vallée II",
+   "position": 11,
+   "title": "Oklahoma - Piano/Vocal Demo, 1975",
+   "artists": "Billy Joel",
+   "uri": "spotify:track:5VGPmilSP6Bm22JJ9kK5YM",
+   "duration_ms": 152245,
+   "url": "https://open.spotify.com/track/5VGPmilSP6Bm22JJ9kK5YM",
+   "album": "Turnstiles (50th Anniversary Edition)",
+   "release_date": "2026-12-11"
+  },
+  {
+   "position": 12,
+   "title": "The Scent of the Organism",
+   "artists": "Jordmån",
+   "uri": "spotify:track:4WqWwdmGGx2DJgb9mltvJ6",
+   "duration_ms": 1198267,
+   "url": "https://open.spotify.com/track/4WqWwdmGGx2DJgb9mltvJ6",
+   "album": "Feromoner",
+   "release_date": "2026-12-10"
+  },
+  {
+   "position": 13,
+   "title": "De-ale vieții",
+   "artists": "Lizabett Russo",
+   "uri": "spotify:track:3kV0Ely3gfT85z69WS7Fdo",
+   "duration_ms": 215722,
+   "url": "https://open.spotify.com/track/3kV0Ely3gfT85z69WS7Fdo",
+   "album": "Pe Unde Trece Dorul",
    "release_date": "2026-11-27"
   },
   {
-   "position": 18,
-   "title": "la plus violente des morts pour tout les ennemies de l'amou",
-   "artists": "Richard Edwards Margot & The Nuclear So and So's, Margot & The Nuclear So And So's",
-   "uri": "spotify:track:4FQSvitfhQDuvFGXAM0mPu",
-   "duration_ms": 168533,
-   "url": "https://open.spotify.com/track/4FQSvitfhQDuvFGXAM0mPu",
-   "album": "nepo babies take manhattan (Deluxe Edition)",
-   "release_date": "2026-11-25"
+   "position": 14,
+   "title": "Raising the Sail (Arr. for Harp by Reyer Zwart)",
+   "artists": "Philip Glass, Lavinia Meijer",
+   "uri": "spotify:track:28B9Xh2dhVdLwyskCVeKRh",
+   "duration_ms": 173548,
+   "url": "https://open.spotify.com/track/28B9Xh2dhVdLwyskCVeKRh",
+   "album": "Raising the Sail (Arr. for Harp by Reyer Zwart)",
+   "release_date": "2026-12-11"
   },
   {
-   "position": 19,
-   "title": "Girl Asks Boy, Pt. 1",
-   "artists": "The Westerlies",
-   "uri": "spotify:track:5nIDIIJukQsoSchkuhAHM7",
-   "duration_ms": 289290,
-   "url": "https://open.spotify.com/track/5nIDIIJukQsoSchkuhAHM7",
-   "album": "Old Times / Girl Asks Boy, Pt. 1",
-   "release_date": "2026-11-20"
+   "position": 15,
+   "title": "When She Loved Me",
+   "artists": "Hugo Piper",
+   "uri": "spotify:track:2qFnKhP4VA0u3mgqZjOTMw",
+   "duration_ms": 197614,
+   "url": "https://open.spotify.com/track/2qFnKhP4VA0u3mgqZjOTMw",
+   "album": "When She Loved Me",
+   "release_date": "2026-12-12"
   },
   {
-   "position": 20,
-   "title": "hollow hill",
-   "artists": "al.so, Moses Yoofee, Robi, Marius Max, Miriam Adefris",
-   "uri": "spotify:track:5opDtksIYhT1QIwoh6V6nR",
-   "duration_ms": 499971,
-   "url": "https://open.spotify.com/track/5opDtksIYhT1QIwoh6V6nR",
-   "album": "portunes",
-   "release_date": "2026-11-20"
-  },
-  {
-   "position": 21,
-   "title": "Moon River (From \"Breakfast at Tiffany's\")",
-   "artists": "Henry Mancini, Johnny Mercer, Soirée Musique",
-   "uri": "spotify:track:35Tq5WPMpeByfKBe0zgiIt",
-   "duration_ms": 200928,
-   "url": "https://open.spotify.com/track/35Tq5WPMpeByfKBe0zgiIt",
-   "album": "Moon River (From \"Breakfast at Tiffany's\")",
-   "release_date": "2026-12-04"
-  },
-  {
-   "position": 22,
-   "title": "Fool's Paradise",
-   "artists": "Jesse Harris",
-   "uri": "spotify:track:32Nd5vQzJvsynuPaYEgddL",
-   "duration_ms": 238600,
-   "url": "https://open.spotify.com/track/32Nd5vQzJvsynuPaYEgddL",
-   "album": "Fool's Paradise",
-   "release_date": "2026-11-20"
-  },
-  {
-   "position": 23,
-   "title": "Titoli di testa",
-   "artists": "Alberto Iglesias",
-   "uri": "spotify:track:5eBmXjqQ3m1vQpkzUFnQLH",
-   "duration_ms": 110986,
-   "url": "https://open.spotify.com/track/5eBmXjqQ3m1vQpkzUFnQLH",
-   "album": "Succederà questa notte (Colonna Sonora Originale)",
-   "release_date": "2026-12-03"
-  },
-  {
-   "position": 24,
-   "title": "Costa Verde",
-   "artists": "Blanco White",
-   "uri": "spotify:track:3S3BTmWCj7q3Qp5LrpAlSJ",
-   "duration_ms": 68186,
-   "url": "https://open.spotify.com/track/3S3BTmWCj7q3Qp5LrpAlSJ",
-   "album": "Green Island Days",
-   "release_date": "2026-11-20"
-  },
-  {
-   "position": 25,
+   "position": 16,
    "title": "Intro: myr grian dy hiow my chree",
    "artists": "Isla Callister",
    "uri": "spotify:track:3fX2pQBFqtkyGfmFj5kHRP",
@@ -257,37 +167,7 @@
    "release_date": "2026-11-27"
   },
   {
-   "position": 26,
-   "title": "radial",
-   "artists": "al.so, Moses Yoofee, Robi, Marius Max, Miriam Adefris",
-   "uri": "spotify:track:5vYeJVDKU3tZAToWVWfK5e",
-   "duration_ms": 181864,
-   "url": "https://open.spotify.com/track/5vYeJVDKU3tZAToWVWfK5e",
-   "album": "portunes",
-   "release_date": "2026-11-20"
-  },
-  {
-   "position": 27,
-   "title": "Get Off My Stage",
-   "artists": "Emile Mosseri",
-   "uri": "spotify:track:3EacT1CuUxMXtNNY0q652B",
-   "duration_ms": 108000,
-   "url": "https://open.spotify.com/track/3EacT1CuUxMXtNNY0q652B",
-   "album": "The Debut (Original Score)",
-   "release_date": "2026-12-11"
-  },
-  {
-   "position": 28,
-   "title": "Purple Tide",
-   "artists": "oTayo",
-   "uri": "spotify:track:3LbH31nruXp6aJcooBjnKv",
-   "duration_ms": 147500,
-   "url": "https://open.spotify.com/track/3LbH31nruXp6aJcooBjnKv",
-   "album": "Linda Luna",
-   "release_date": "2026-12-08"
-  },
-  {
-   "position": 29,
+   "position": 17,
    "title": "couldn't love you more",
    "artists": "Spencer Zahn",
    "uri": "spotify:track:32xAOh2SZ9KS8NTocLU895",
@@ -297,13 +177,133 @@
    "release_date": "2026-12-08"
   },
   {
-   "position": 30,
+   "position": 18,
    "title": "gather rose",
    "artists": "heka",
    "uri": "spotify:track:6306kLiNolPMdXOW4E98Sw",
    "duration_ms": 490292,
    "url": "https://open.spotify.com/track/6306kLiNolPMdXOW4E98Sw",
    "album": "gather rose",
+   "release_date": "2026-12-04"
+  },
+  {
+   "position": 19,
+   "title": "Dance Dance Dance!",
+   "artists": "Rebekah Reid",
+   "uri": "spotify:track:6kDqiOEGazPWtsVAdArZ61",
+   "duration_ms": 266417,
+   "url": "https://open.spotify.com/track/6kDqiOEGazPWtsVAdArZ61",
+   "album": "Elements of Life EP",
+   "release_date": "2026-12-11"
+  },
+  {
+   "position": 20,
+   "title": "Pour toi",
+   "artists": "Petite-Vallée",
+   "uri": "spotify:track:1eQ3NmtY1OWin4y9HSNlKD",
+   "duration_ms": 237674,
+   "url": "https://open.spotify.com/track/1eQ3NmtY1OWin4y9HSNlKD",
+   "album": "Petite-Vallée II",
+   "release_date": "2026-11-27"
+  },
+  {
+   "position": 21,
+   "title": "It Was Always",
+   "artists": "Burr Island",
+   "uri": "spotify:track:3g8imnVMhnXsQVvgihCbku",
+   "duration_ms": 96941,
+   "url": "https://open.spotify.com/track/3g8imnVMhnXsQVvgihCbku",
+   "album": "It Was Always",
+   "release_date": "2026-12-04"
+  },
+  {
+   "position": 22,
+   "title": "FINALE",
+   "artists": "Ann Demeulemeester",
+   "uri": "spotify:track:4HJAIuGhIM07IOSdPOXwLi",
+   "duration_ms": 78912,
+   "url": "https://open.spotify.com/track/4HJAIuGhIM07IOSdPOXwLi",
+   "album": "DEAR NIGHT THOUGHTS",
+   "release_date": "2026-11-30"
+  },
+  {
+   "position": 23,
+   "title": "Hollow",
+   "artists": "Brianna Dai",
+   "uri": "spotify:track:3r4xHGGs4DEi8uRFx7oWp4",
+   "duration_ms": 122334,
+   "url": "https://open.spotify.com/track/3r4xHGGs4DEi8uRFx7oWp4",
+   "album": "Hollow",
+   "release_date": "2026-11-30"
+  },
+  {
+   "position": 24,
+   "title": "The Shepherd's Song",
+   "artists": "Felix Mendelssohn, Arianna Domini, Matteo Pettenà, Liceo Musicale Percoto",
+   "uri": "spotify:track:2L2fUCuwQ3DKbTsUzqQ8sY",
+   "duration_ms": 142000,
+   "url": "https://open.spotify.com/track/2L2fUCuwQ3DKbTsUzqQ8sY",
+   "album": "Alumni Vol.2",
+   "release_date": "2026-12-11"
+  },
+  {
+   "position": 25,
+   "title": "A Love Song / Universal Interface",
+   "artists": "Robbie Bennett",
+   "uri": "spotify:track:1BOmQniwOyuk2Re012EszF",
+   "duration_ms": 211183,
+   "url": "https://open.spotify.com/track/1BOmQniwOyuk2Re012EszF",
+   "album": "Steloken",
+   "release_date": "2026-12-11"
+  },
+  {
+   "position": 26,
+   "title": "The Lamb The Dove The Bull",
+   "artists": "Ángel Loor",
+   "uri": "spotify:track:3jWbpPz9mbyOvZIztmxhw6",
+   "duration_ms": 53500,
+   "url": "https://open.spotify.com/track/3jWbpPz9mbyOvZIztmxhw6",
+   "album": "Monroe",
+   "release_date": "2026-11-30"
+  },
+  {
+   "position": 27,
+   "title": "Moon River (From \"Breakfast at Tiffany's\")",
+   "artists": "Henry Mancini, Johnny Mercer, Soirée Musique",
+   "uri": "spotify:track:35Tq5WPMpeByfKBe0zgiIt",
+   "duration_ms": 200928,
+   "url": "https://open.spotify.com/track/35Tq5WPMpeByfKBe0zgiIt",
+   "album": "Moon River (From \"Breakfast at Tiffany's\")",
+   "release_date": "2026-12-04"
+  },
+  {
+   "position": 28,
+   "title": "Aurora",
+   "artists": "Simon Christophers, Guilo",
+   "uri": "spotify:track:0liJNAmc4xa9uSvZUHoRZe",
+   "duration_ms": 188861,
+   "url": "https://open.spotify.com/track/0liJNAmc4xa9uSvZUHoRZe",
+   "album": "A Paradisal Path Affair",
+   "release_date": "2026-11-27"
+  },
+  {
+   "position": 29,
+   "title": "Get Off My Stage",
+   "artists": "Emile Mosseri",
+   "uri": "spotify:track:3EacT1CuUxMXtNNY0q652B",
+   "duration_ms": 108000,
+   "url": "https://open.spotify.com/track/3EacT1CuUxMXtNNY0q652B",
+   "album": "The Debut (Original Score)",
+   "release_date": "2026-12-11"
+  },
+  {
+   "position": 30,
+   "title": "Crepuscule with Nellie",
+   "artists": "Dollar Brand",
+   "uri": "spotify:track:24VeTQYWqUCkkZycaIc3E1",
+   "duration_ms": 234866,
+   "url": "https://open.spotify.com/track/24VeTQYWqUCkkZycaIc3E1",
+   "album": "Prelude to the Sun",
    "release_date": "2026-12-04"
   }
  ]
