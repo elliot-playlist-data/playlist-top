@@ -1125,24 +1125,24 @@
   "top": [
    {
     "position": 1,
-    "title": "Dirt",
-    "artists": "Julien Baker, TORRES",
-    "uri": "spotify:track:226ut3LML96VX6Kqwo2rWR",
-    "url": "https://open.spotify.com/track/226ut3LML96VX6Kqwo2rWR"
-   },
-   {
-    "position": 2,
     "title": "The Only Marble I've Got Left",
     "artists": "Julien Baker, TORRES",
     "uri": "spotify:track:5it3ewecYnjQwFjnaKaUOt",
     "url": "https://open.spotify.com/track/5it3ewecYnjQwFjnaKaUOt"
    },
    {
-    "position": 3,
+    "position": 2,
     "title": "Sugar in the Tank",
     "artists": "Julien Baker, TORRES",
     "uri": "spotify:track:27Xxf6AtaSpXE47Xzvua9r",
     "url": "https://open.spotify.com/track/27Xxf6AtaSpXE47Xzvua9r"
+   },
+   {
+    "position": 3,
+    "title": "Bottom of a Bottle",
+    "artists": "Julien Baker, TORRES",
+    "uri": "spotify:track:27fkRoVhHpHBKsDLZnC9my",
+    "url": "https://open.spotify.com/track/27fkRoVhHpHBKsDLZnC9my"
    }
   ]
  },
