@@ -1125,24 +1125,24 @@
   "top": [
    {
     "position": 1,
-    "title": "Off the Wagon",
-    "artists": "Julien Baker, TORRES",
-    "uri": "spotify:track:3W5X2EOeqTPI77V3gfosm2",
-    "url": "https://open.spotify.com/track/3W5X2EOeqTPI77V3gfosm2"
-   },
-   {
-    "position": 2,
-    "title": "Tuesday",
-    "artists": "Julien Baker, TORRES",
-    "uri": "spotify:track:3qQR42UkN38B09iUuPujiE",
-    "url": "https://open.spotify.com/track/3qQR42UkN38B09iUuPujiE"
-   },
-   {
-    "position": 3,
     "title": "Showdown",
     "artists": "Julien Baker, TORRES",
     "uri": "spotify:track:79n8JVMRGBl5NLq5STJNHW",
     "url": "https://open.spotify.com/track/79n8JVMRGBl5NLq5STJNHW"
+   },
+   {
+    "position": 2,
+    "title": "Sylvia",
+    "artists": "Julien Baker, TORRES",
+    "uri": "spotify:track:6iswrVICxOaLvZGU03Snvf",
+    "url": "https://open.spotify.com/track/6iswrVICxOaLvZGU03Snvf"
+   },
+   {
+    "position": 3,
+    "title": "Goodbye Baby",
+    "artists": "Julien Baker, TORRES",
+    "uri": "spotify:track:4xBqDpbqggoC6Q2KtuTxir",
+    "url": "https://open.spotify.com/track/4xBqDpbqggoC6Q2KtuTxir"
    }
   ]
  },
