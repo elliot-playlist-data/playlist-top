@@ -1,0 +1,310 @@
+{
+ "playlist": "Release Radar",
+ "description": "",
+ "playlist_url": "https://open.spotify.com/playlist/37i9dQZEVXbrXWqExOoY31",
+ "captured_at": "2027-01-01T10:57:16+00:00",
+ "source": "embed",
+ "track_count": 30,
+ "tracks": [
+  {
+   "position": 1,
+   "title": "The Boy Who Lived - from \"Harry Potter and the Philosopher's Stone\"",
+   "artists": "Hans Zimmer, Kara Talve, Anže Rozman",
+   "uri": "spotify:track:50KL8lMeyMDjBiritTZGNS",
+   "duration_ms": 296673,
+   "url": "https://open.spotify.com/track/50KL8lMeyMDjBiritTZGNS",
+   "album": "The Boy Who Lived (from \"Harry Potter and the Philosopher's Stone\")",
+   "release_date": "2026-12-25"
+  },
+  {
+   "position": 2,
+   "title": "Tallis: Lamentations of Jeremiah, First Lesson: Beth. \"Plorans ploravit in nocte\"",
+   "artists": "Thomas Tallis, Choir of King's College, Cambridge, Philip Ledger",
+   "uri": "spotify:track:03ewhqxSV91amZq2c1c6XM",
+   "duration_ms": 266400,
+   "url": "https://open.spotify.com/track/03ewhqxSV91amZq2c1c6XM",
+   "album": "Night Sketches",
+   "release_date": "2026-12-31"
+  },
+  {
+   "position": 3,
+   "title": "Clay Pigeons",
+   "artists": "Angie McMahon",
+   "uri": "spotify:track:4903L3CuqkcjRFAsQmkJOg",
+   "duration_ms": 277561,
+   "url": "https://open.spotify.com/track/4903L3CuqkcjRFAsQmkJOg",
+   "album": "Clay Pigeons",
+   "release_date": "2026-12-04"
+  },
+  {
+   "position": 4,
+   "title": "Lone Whitethorn (feat. Anna B Savage) - Steven Wilson Remix",
+   "artists": "Orbital, Anna B Savage, Steven Wilson",
+   "uri": "spotify:track:5NmtLgz61OamEegW2sOr9r",
+   "duration_ms": 809913,
+   "url": "https://open.spotify.com/track/5NmtLgz61OamEegW2sOr9r",
+   "album": "Lone Whitethorn (Steven Wilson Remix)",
+   "release_date": "2026-12-18"
+  },
+  {
+   "position": 5,
+   "title": "\"Visions fugitives\": song without words",
+   "artists": "John Adams, Víkingur Ólafsson",
+   "uri": "spotify:track:3qf7Y1LZ5FtCS4DzwlDuRk",
+   "duration_ms": 431140,
+   "url": "https://open.spotify.com/track/3qf7Y1LZ5FtCS4DzwlDuRk",
+   "album": "Adams: \"Visions fugitives\": song without words",
+   "release_date": "2026-12-04"
+  },
+  {
+   "position": 6,
+   "title": "I Tried (After Cello Suite No. 2 in D Minor, BWV 1008: I. Prélude)",
+   "artists": "Anastasia Kobekina, Ringdown",
+   "uri": "spotify:track:6OccbB8hMKWSnEDHpnOz3K",
+   "duration_ms": 346181,
+   "url": "https://open.spotify.com/track/6OccbB8hMKWSnEDHpnOz3K",
+   "album": "I Tried (After Cello Suite No. 2 in D Minor, BWV 1008: I. Prélude)",
+   "release_date": "2026-12-04"
+  },
+  {
+   "position": 7,
+   "title": "Skutsi",
+   "artists": "Maa ilmasta",
+   "uri": "spotify:track:60QxaKRHKPhA7OYaNWPJmC",
+   "duration_ms": 154786,
+   "url": "https://open.spotify.com/track/60QxaKRHKPhA7OYaNWPJmC",
+   "album": "Kasvio",
+   "release_date": "2026-12-08"
+  },
+  {
+   "position": 8,
+   "title": "Sepia",
+   "artists": "Mahir",
+   "uri": "spotify:track:5cU8gqcW1uxkMj1P4yYVlY",
+   "duration_ms": 136515,
+   "url": "https://open.spotify.com/track/5cU8gqcW1uxkMj1P4yYVlY",
+   "album": "Sepia",
+   "release_date": "2026-12-05"
+  },
+  {
+   "position": 9,
+   "title": "gather rose",
+   "artists": "heka",
+   "uri": "spotify:track:6306kLiNolPMdXOW4E98Sw",
+   "duration_ms": 490292,
+   "url": "https://open.spotify.com/track/6306kLiNolPMdXOW4E98Sw",
+   "album": "gather rose",
+   "release_date": "2026-12-04"
+  },
+  {
+   "position": 10,
+   "title": "Every Teardrop Cried",
+   "artists": "The Flaming Lips",
+   "uri": "spotify:track:37CmL3YRIoYs2e6ln09wC1",
+   "duration_ms": 233085,
+   "url": "https://open.spotify.com/track/37CmL3YRIoYs2e6ln09wC1",
+   "album": "Every Teardrop Cried",
+   "release_date": "2026-12-09"
+  },
+  {
+   "position": 11,
+   "title": "Raising the Sail (Arr. for Harp by Reyer Zwart)",
+   "artists": "Philip Glass, Lavinia Meijer",
+   "uri": "spotify:track:28B9Xh2dhVdLwyskCVeKRh",
+   "duration_ms": 173548,
+   "url": "https://open.spotify.com/track/28B9Xh2dhVdLwyskCVeKRh",
+   "album": "Raising the Sail (Arr. for Harp by Reyer Zwart)",
+   "release_date": "2026-12-11"
+  },
+  {
+   "position": 12,
+   "title": "Kudurgailaan (Breath of the Mountain)",
+   "artists": "Soriah",
+   "uri": "spotify:track:3njxmGCjMVjpiqpiSJ7JFk",
+   "duration_ms": 6702447,
+   "url": "https://open.spotify.com/track/3njxmGCjMVjpiqpiSJ7JFk",
+   "album": "Kudurgailaan (Breath of the Mountain)",
+   "release_date": "2026-12-04"
+  },
+  {
+   "position": 13,
+   "title": "Bird of Paradise",
+   "artists": "Netherfriends, Flip Phone",
+   "uri": "spotify:track:4Cun1MB0xV2NATx35iJ6tA",
+   "duration_ms": 196363,
+   "url": "https://open.spotify.com/track/4Cun1MB0xV2NATx35iJ6tA",
+   "album": "Songs for Plants",
+   "release_date": "2026-12-11"
+  },
+  {
+   "position": 14,
+   "title": "Strauss, R: 5 Lieder, Op. 47: No. 2, Des Dichters Abendgang",
+   "artists": "Richard Strauss, Montserrat Caballé, Alexis Weissenberg",
+   "uri": "spotify:track:2PqLZnZ6k8hLP2CkE6v2Xj",
+   "duration_ms": 473586,
+   "url": "https://open.spotify.com/track/2PqLZnZ6k8hLP2CkE6v2Xj",
+   "album": "Richard Strauss: Mélodies",
+   "release_date": "2026-12-04"
+  },
+  {
+   "position": 15,
+   "title": "When She Loved Me",
+   "artists": "Hugo Piper",
+   "uri": "spotify:track:2qFnKhP4VA0u3mgqZjOTMw",
+   "duration_ms": 197614,
+   "url": "https://open.spotify.com/track/2qFnKhP4VA0u3mgqZjOTMw",
+   "album": "When She Loved Me",
+   "release_date": "2026-12-12"
+  },
+  {
+   "position": 16,
+   "title": "couldn't love you more",
+   "artists": "Spencer Zahn",
+   "uri": "spotify:track:32xAOh2SZ9KS8NTocLU895",
+   "duration_ms": 257723,
+   "url": "https://open.spotify.com/track/32xAOh2SZ9KS8NTocLU895",
+   "album": "couldn't love you more",
+   "release_date": "2026-12-08"
+  },
+  {
+   "position": 17,
+   "title": "Dance Dance Dance!",
+   "artists": "Rebekah Reid",
+   "uri": "spotify:track:6kDqiOEGazPWtsVAdArZ61",
+   "duration_ms": 266417,
+   "url": "https://open.spotify.com/track/6kDqiOEGazPWtsVAdArZ61",
+   "album": "Elements of Life EP",
+   "release_date": "2026-12-11"
+  },
+  {
+   "position": 18,
+   "title": "String Quartet No. 1 “Hypnagogia”, Op. 7: Cycle III",
+   "artists": "Julián De La Chica, Kahlo Quartet",
+   "uri": "spotify:track:5pYLvJiOXZm6rDH4iMmPmu",
+   "duration_ms": 141735,
+   "url": "https://open.spotify.com/track/5pYLvJiOXZm6rDH4iMmPmu",
+   "album": "De La Chica: After Beauty",
+   "release_date": "2026-12-11"
+  },
+  {
+   "position": 19,
+   "title": "MINIATURE 020",
+   "artists": "Pierre Daven-Keller",
+   "uri": "spotify:track:0GdVU6LglkYiHcN8EIwayy",
+   "duration_ms": 129733,
+   "url": "https://open.spotify.com/track/0GdVU6LglkYiHcN8EIwayy",
+   "album": "MINIATURES",
+   "release_date": "2026-12-18"
+  },
+  {
+   "position": 20,
+   "title": "Get Off My Stage",
+   "artists": "Emile Mosseri",
+   "uri": "spotify:track:3EacT1CuUxMXtNNY0q652B",
+   "duration_ms": 108000,
+   "url": "https://open.spotify.com/track/3EacT1CuUxMXtNNY0q652B",
+   "album": "The Debut (Original Score)",
+   "release_date": "2026-12-11"
+  },
+  {
+   "position": 21,
+   "title": "Crepuscule with Nellie",
+   "artists": "Dollar Brand",
+   "uri": "spotify:track:24VeTQYWqUCkkZycaIc3E1",
+   "duration_ms": 234866,
+   "url": "https://open.spotify.com/track/24VeTQYWqUCkkZycaIc3E1",
+   "album": "Prelude to the Sun",
+   "release_date": "2026-12-04"
+  },
+  {
+   "position": 22,
+   "title": "Amarillo Slim",
+   "artists": "Charley Crockett",
+   "uri": "spotify:track:6diryvMcIclTm2HopFg0QU",
+   "duration_ms": 239972,
+   "url": "https://open.spotify.com/track/6diryvMcIclTm2HopFg0QU",
+   "album": "Amarillo Slim",
+   "release_date": "2026-12-25"
+  },
+  {
+   "position": 23,
+   "title": "It Was Always",
+   "artists": "Burr Island",
+   "uri": "spotify:track:3g8imnVMhnXsQVvgihCbku",
+   "duration_ms": 96941,
+   "url": "https://open.spotify.com/track/3g8imnVMhnXsQVvgihCbku",
+   "album": "It Was Always",
+   "release_date": "2026-12-04"
+  },
+  {
+   "position": 24,
+   "title": "Mercy",
+   "artists": "Floraleda Sacchi, Giovanni Scoz",
+   "uri": "spotify:track:5Op8S4Lnd5d97TuWoUjxoN",
+   "duration_ms": 306960,
+   "url": "https://open.spotify.com/track/5Op8S4Lnd5d97TuWoUjxoN",
+   "album": "Mercy",
+   "release_date": "2026-12-10"
+  },
+  {
+   "position": 25,
+   "title": "Moon River (From \"Breakfast at Tiffany's\")",
+   "artists": "Henry Mancini, Johnny Mercer, Soirée Musique",
+   "uri": "spotify:track:35Tq5WPMpeByfKBe0zgiIt",
+   "duration_ms": 200928,
+   "url": "https://open.spotify.com/track/35Tq5WPMpeByfKBe0zgiIt",
+   "album": "Moon River (From \"Breakfast at Tiffany's\")",
+   "release_date": "2026-12-04"
+  },
+  {
+   "position": 26,
+   "title": "The Shepherd's Song",
+   "artists": "Felix Mendelssohn, Arianna Domini, Matteo Pettenà, Liceo Musicale Percoto",
+   "uri": "spotify:track:2L2fUCuwQ3DKbTsUzqQ8sY",
+   "duration_ms": 142000,
+   "url": "https://open.spotify.com/track/2L2fUCuwQ3DKbTsUzqQ8sY",
+   "album": "Alumni Vol.2",
+   "release_date": "2026-12-11"
+  },
+  {
+   "position": 27,
+   "title": "Cheap Imitation: No. 2",
+   "artists": "John Cage, Marco Fusi",
+   "uri": "spotify:track:7wFsn7gGaZLTcJHpHPZmDz",
+   "duration_ms": 488451,
+   "url": "https://open.spotify.com/track/7wFsn7gGaZLTcJHpHPZmDz",
+   "album": "About Cage, Vol. 11",
+   "release_date": "2026-12-18"
+  },
+  {
+   "position": 28,
+   "title": "Jobiniana No. 6 for String Quintet",
+   "artists": "João Marcondes",
+   "uri": "spotify:track:2bbsNHVI6OuxQiIAWpIQbg",
+   "duration_ms": 105734,
+   "url": "https://open.spotify.com/track/2bbsNHVI6OuxQiIAWpIQbg",
+   "album": "Marcondes: Jobiniana No. 6 for String Quintet",
+   "release_date": "2026-12-11"
+  },
+  {
+   "position": 29,
+   "title": "It's Yourself - Bonus Track",
+   "artists": "Gazzara",
+   "uri": "spotify:track:6jPqEi5wmWoxqwWWu9VjV5",
+   "duration_ms": 413635,
+   "url": "https://open.spotify.com/track/6jPqEi5wmWoxqwWWu9VjV5",
+   "album": "A Tale Of The Trick (Gazzara plays Genesis)",
+   "release_date": "2026-12-11"
+  },
+  {
+   "position": 30,
+   "title": "The Singing Whale",
+   "artists": "León Chiprout",
+   "uri": "spotify:track:11THrhtPqXjUh6JL9AUo4y",
+   "duration_ms": 296947,
+   "url": "https://open.spotify.com/track/11THrhtPqXjUh6JL9AUo4y",
+   "album": "The singing whale",
+   "release_date": "2026-12-04"
+  }
+ ]
+}
